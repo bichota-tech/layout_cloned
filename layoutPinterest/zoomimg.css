@@ -1,0 +1,36 @@
+.imagen-pequena{
+    margin-bottom: 15px;
+    border-radius: 10px;
+    width: 100%;
+}
+/* Modal general */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  padding-top: 60px;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0,0,0,0.8);
+}
+
+/* Imagen en el modal */
+.modal-contenido {
+  display: block;
+  margin: auto;
+  width: 50%;
+  height: auto;
+}
+
+.cerrar {
+  position: absolute;
+  top: 30px;
+  right: 40px;
+  color: white;
+  font-size: 40px;
+  font-weight: bold;
+  cursor: pointer;
+}

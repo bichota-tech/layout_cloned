@@ -19,10 +19,6 @@ h6{
 }
 
 .container{
-    /* display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    justify-content: center; */
     column-gap: .7rem;
     column-count: 2;
     overflow: hidden;
@@ -30,14 +26,6 @@ h6{
 
 .pics{
     break-inside: avoid;
-
-}
-
-
-img{
-    
-    margin-bottom: 15px;
-    border-radius: 10px;
 }
 
 .image-hover{
@@ -51,9 +39,9 @@ img{
     width: 100%;
 }
 
-.texto-hover {
+.texto-hover{
     position: absolute;
-    text-align:left ;
+    text-align:center ;
     bottom: 0;
     color: white;
     width: 100%;
